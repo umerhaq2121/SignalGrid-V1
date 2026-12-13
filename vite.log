@@ -1,0 +1,529 @@
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m575[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m3000[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.100.7:[1m3000[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m7:15:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m7:16:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m7:16:56 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Canvas3D.tsx, /src/index.css[22m
+[2m7:16:56 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/ConsoleLog.tsx[22m
+[2m7:16:56 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/SignalGridFooter.tsx[22m
+[2m7:44:20 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types.ts[22m
+[2m7:44:30 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m7:44:44 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m8:56:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m8:56:36 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m8:56:38 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m8:56:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m8:56:43 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m8:56:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m8:56:47 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m8:57:14 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m8:57:15 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m8:57:36 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m8:57:36 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:22:34 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types.ts[22m
+[2m9:22:36 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m9:23:11 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:23:11 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:23:31 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:23:31 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:24:19 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:24:19 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:24:42 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:24:42 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:37:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m9:37:43 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m9:38:07 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:38:07 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:39:05 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:39:05 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:40:05 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:40:06 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:40:16 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:40:17 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:53:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m9:53:17 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m9:53:18 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m10:00:22 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:00:33 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:00:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:00:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:01:02 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:19:26 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /src/components/ErrorBoundary.tsx[22m
+[2m10:19:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ValidationToast.tsx, /src/index.css[22m
+[2m10:19:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ValidationToast.tsx, /src/index.css[22m
+[2m10:19:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ErrorBoundary.tsx, /src/index.css[22m
+[2m10:20:03 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ErrorBoundary.tsx, /src/index.css[22m
+[2m10:20:11 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:20:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:20:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:36:19 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:36:38 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:36:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:37:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:37:38 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:37:58 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:40:49 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/PingPanel.tsx, /src/index.css[22m
+[2m10:41:03 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/PingPanel.tsx, /src/index.css[22m
+[2m10:55:18 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:55:27 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:55:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:56:57 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:57:42 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/SuiteSearchBar.tsx, /src/index.css[22m
+[2m10:57:49 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ApiExecutionForm.tsx, /src/index.css[22m
+[2m10:58:11 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ApiExecutionForm.tsx, /src/index.css[22m
+[2m10:58:18 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/PingPanel.tsx, /src/index.css[22m
+[2m10:58:18 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\Umer's workstation\Desktop\SignalGrid - V1\src\components\suites\PingPanel.tsx: Unterminated JSX contents. (231:10)
+
+[0m [90m 229 |[31m         [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 230 |[31m       [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+[31m[1m>[22m[31m[90m 231 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m     |[31m           [31m[1m^[22m[31m
+ [90m 232 |[31m   )[33m;[31m
+ [90m 233 |[31m }
+ [90m 234 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/Umer's workstation/Desktop/SignalGrid - V1/src/components/suites/PingPanel.tsx[39m:231:10
+[33m  229|          </div>
+  230|        </div>
+  231|      </div>
+     |            ^
+  232|    );
+  233|  }[39m
+      at constructor (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxReadToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4464:20)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4790:12)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10008:11)
+      at TypeScriptParserMixin.nextToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5803:10)
+      at TypeScriptParserMixin.next (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5713:10)
+      at TypeScriptParserMixin.eat (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5717:12)
+      at TypeScriptParserMixin.expect (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6919:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4696:10)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4711:37)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4714:32)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12776:17)
+[2m10:58:18 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\Umer's workstation\Desktop\SignalGrid - V1\src\components\suites\PingPanel.tsx: Unterminated JSX contents. (231:10)
+
+[0m [90m 229 |[31m         [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 230 |[31m       [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+[31m[1m>[22m[31m[90m 231 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m     |[31m           [31m[1m^[22m[31m
+ [90m 232 |[31m   )[33m;[31m
+ [90m 233 |[31m }
+ [90m 234 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/Umer's workstation/Desktop/SignalGrid - V1/src/components/suites/PingPanel.tsx[39m:231:10
+[33m  229|          </div>
+  230|        </div>
+  231|      </div>
+     |            ^
+  232|    );
+  233|  }[39m
+      at constructor (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxReadToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4464:20)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4790:12)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10008:11)
+      at TypeScriptParserMixin.nextToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5803:10)
+      at TypeScriptParserMixin.next (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5713:10)
+      at TypeScriptParserMixin.eat (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5717:12)
+      at TypeScriptParserMixin.expect (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6919:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4696:10)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4711:37)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4714:32)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12776:17)
+[2m10:58:19 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\Umer's workstation\Desktop\SignalGrid - V1\src\components\suites\PingPanel.tsx: Unterminated JSX contents. (231:10)
+
+[0m [90m 229 |[31m         [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 230 |[31m       [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+[31m[1m>[22m[31m[90m 231 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m     |[31m           [31m[1m^[22m[31m
+ [90m 232 |[31m   )[33m;[31m
+ [90m 233 |[31m }
+ [90m 234 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/Umer's workstation/Desktop/SignalGrid - V1/src/components/suites/PingPanel.tsx[39m:231:10
+[33m  229|          </div>
+  230|        </div>
+  231|      </div>
+     |            ^
+  232|    );
+  233|  }[39m
+      at constructor (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxReadToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4464:20)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4790:12)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10008:11)
+      at TypeScriptParserMixin.nextToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5803:10)
+      at TypeScriptParserMixin.next (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5713:10)
+      at TypeScriptParserMixin.eat (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5717:12)
+      at TypeScriptParserMixin.expect (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6919:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4696:10)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4711:37)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4714:32)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12776:17)
+[2m10:58:48 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/PingPanel.tsx, /src/index.css[22m
+[2m10:58:48 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\Umer's workstation\Desktop\SignalGrid - V1\src\components\suites\PingPanel.tsx: Unterminated JSX contents. (231:10)
+
+[0m [90m 229 |[31m         [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 230 |[31m       [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+[31m[1m>[22m[31m[90m 231 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m     |[31m           [31m[1m^[22m[31m
+ [90m 232 |[31m   )[33m;[31m
+ [90m 233 |[31m }
+ [90m 234 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/Umer's workstation/Desktop/SignalGrid - V1/src/components/suites/PingPanel.tsx[39m:231:10
+[33m  229|          </div>
+  230|        </div>
+  231|      </div>
+     |            ^
+  232|    );
+  233|  }[39m
+      at constructor (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxReadToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4464:20)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4790:12)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10008:11)
+      at TypeScriptParserMixin.nextToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5803:10)
+      at TypeScriptParserMixin.next (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5713:10)
+      at TypeScriptParserMixin.eat (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5717:12)
+      at TypeScriptParserMixin.expect (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6919:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4696:10)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4711:37)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4714:32)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12776:17)
+[2m10:58:48 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\Umer's workstation\Desktop\SignalGrid - V1\src\components\suites\PingPanel.tsx: Unterminated JSX contents. (231:10)
+
+[0m [90m 229 |[31m         [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 230 |[31m       [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+[31m[1m>[22m[31m[90m 231 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m     |[31m           [31m[1m^[22m[31m
+ [90m 232 |[31m   )[33m;[31m
+ [90m 233 |[31m }
+ [90m 234 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/Umer's workstation/Desktop/SignalGrid - V1/src/components/suites/PingPanel.tsx[39m:231:10
+[33m  229|          </div>
+  230|        </div>
+  231|      </div>
+     |            ^
+  232|    );
+  233|  }[39m
+      at constructor (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxReadToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4464:20)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4790:12)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10008:11)
+      at TypeScriptParserMixin.nextToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5803:10)
+      at TypeScriptParserMixin.next (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5713:10)
+      at TypeScriptParserMixin.eat (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5717:12)
+      at TypeScriptParserMixin.expect (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6919:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4696:10)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4711:37)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4714:32)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12776:17)
+[2m10:58:48 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\Umer's workstation\Desktop\SignalGrid - V1\src\components\suites\PingPanel.tsx: Unterminated JSX contents. (231:10)
+
+[0m [90m 229 |[31m         [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 230 |[31m       [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+[31m[1m>[22m[31m[90m 231 |[31m     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m     |[31m           [31m[1m^[22m[31m
+ [90m 232 |[31m   )[33m;[31m
+ [90m 233 |[31m }
+ [90m 234 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/Umer's workstation/Desktop/SignalGrid - V1/src/components/suites/PingPanel.tsx[39m:231:10
+[33m  229|          </div>
+  230|        </div>
+  231|      </div>
+     |            ^
+  232|    );
+  233|  }[39m
+      at constructor (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6620:19)
+      at TypeScriptParserMixin.jsxReadToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4464:20)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4790:12)
+      at TypeScriptParserMixin.getTokenFromCode (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10008:11)
+      at TypeScriptParserMixin.nextToken (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5803:10)
+      at TypeScriptParserMixin.next (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5713:10)
+      at TypeScriptParserMixin.eat (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:5717:12)
+      at TypeScriptParserMixin.expect (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6919:15)
+      at TypeScriptParserMixin.jsxParseClosingElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4696:10)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4711:37)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4714:32)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4765:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4775:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:39
+      at TypeScriptParserMixin.tryParse (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:6928:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9796:18)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12455:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10821:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12522:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11701:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11357:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:4780:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11102:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11087:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:11067:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9858:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10920:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10925:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10902:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10852:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9807:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10805:23)
+      at C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12450:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:10801:17)
+      at TypeScriptParserMixin.parseReturnStatement (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:13171:28)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12827:21)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:9529:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12796:17)
+      at TypeScriptParserMixin.parseStatementListItem (C:\Users\Umer's workstation\Desktop\SignalGrid - V1\node_modules\@babel\parser\lib\index.js:12776:17)
+[2m10:59:06 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/PingPanel.tsx, /src/index.css[22m
+[2m10:59:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/PingPanel.tsx, /src/index.css[22m
+[2m10:59:31 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/DnsPanel.tsx, /src/index.css[22m
+[2m10:59:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/DnsPanel.tsx, /src/index.css[22m
+[2m10:59:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/SslPanel.tsx, /src/index.css[22m
+[2m11:00:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/SslPanel.tsx, /src/index.css[22m
+[2m11:00:35 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/WhoisPanel.tsx, /src/index.css[22m
+[2m11:00:47 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/RedirectPanel.tsx, /src/index.css[22m
+[2m11:00:55 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/RedirectPanel.tsx, /src/index.css[22m
+[2m11:01:05 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/RedirectPanel.tsx, /src/index.css[22m
+[2m11:01:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/HealthPanel.tsx, /src/index.css[22m
+[2m11:01:28 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/HealthPanel.tsx, /src/index.css[22m
+[2m11:01:39 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:01:54 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:02:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:02:25 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:02:37 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:02:48 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:02:59 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:03:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:03:37 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:03:51 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m11:04:04 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m11:04:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/AvailabilityPanel.tsx, /src/index.css[22m
+[2m11:05:09 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ConsoleStream.tsx, /src/index.css[22m
+[2m11:05:21 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ConsoleStream.tsx, /src/index.css[22m
+[2m11:07:33 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:08:01 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:08:17 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:25:01 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:29:17 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:30:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:30:39 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:31:15 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:40:00 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:40:16 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:40:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:41:10 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:41:18 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:58:30 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:58:32 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:59:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:59:32 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:59:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m11:59:36 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/suites/ApiPerfPanel.tsx, /src/index.css[22m
+[2m12:54:37 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/main.tsx[22m
+[2m12:56:25 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m12:56:57 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/CyberCursor.tsx, /src/index.css[22m
+^C

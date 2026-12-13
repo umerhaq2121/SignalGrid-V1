@@ -1,0 +1,10 @@
+
+> signalgrid@1.0.0 dev
+> vite --host 127.0.0.1
+
+Port 3000 is in use, trying another one...
+
+  VITE v5.4.21  ready in 571 ms
+
+  ➜  Local:   http://127.0.0.1:3001/
+  ➜  press h + enter to show help
